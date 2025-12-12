@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .text-strong {
+            color: #17222c;
+        }
+        .dark .text-strong {
+            color: #ffffff;
+        }
+        .text-subtle {
+            color: #6a7f95;
+        }
+        .dark .text-subtle {
+            color: #a0b3c6;
+        }
+        .bg-subtle {
+            background-color: #e3e8ee;
+        }
+        .dark .bg-subtle {
+            background-color: #202e3d;
+        }
+        .border-subtle {
+            border-color: #e3e8ee;
+        }
+        .dark .border-subtle {
+            border-color: #202e3d;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div>
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="w-12"></div>
+<h1 class="text-strong text-lg font-bold tracking-tight">Portfolio</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full text-strong">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56a104.11,104.11,0,0,0,104,104,106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"></path>
+</svg>
+</button>
+</div>
+</header>
+<main class="p-4">
+<section class="mb-8 flex flex-col items-center gap-4 text-center">
+<div class="h-32 w-32 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCnmjVkx0xC2S9t0t3ns0HGd3zLH7BsOMlXyeDmH6BGyFq-B874DbUmlO_msHbTvmD92DPaioSjF5jrO80eXfuqbu_W_60lCZtYvM4G80m6ZSakiOFndjy6-iYSwlBks7D7qeY3031ZUbWRICS4duIi0eYzSCYAWxgEuFJZG7-zJxuaIX7Xzh25gRV8ZvtR7d2bD71G6-EpesnCt-DmHuYiz-Nic_IiNFGQAgy2mNG8jlIl6RVpe-4Gy-LIyPx74P9ON739R4-URro");'></div>
+<div>
+<h2 class="text-strong text-2xl font-bold">Ethan Carter</h2>
+<p class="text-subtle">Full-Stack JavaScript Engineer</p>
+<p class="text-subtle">React, Next.js, Node.js, Redux</p>
+</div>
+</section>
+<section class="mb-8">
+<h3 class="text-strong mb-3 text-xl font-bold">About Me</h3>
+<p class="text-subtle leading-relaxed">
+                        I'm a seasoned full-stack JavaScript engineer specializing in building scalable SaaS applications. My expertise lies in React, Next.js, Node.js, Redux, and implementing monorepo patterns for efficient development workflows. I'm passionate about creating clean, responsive, and user-friendly interfaces that deliver exceptional user experiences.
+                    </p>
+</section>
+<section class="mb-8">
+<h3 class="text-strong mb-3 text-xl font-bold">Skills</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">React</span>
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">Next.js</span>
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">Node.js</span>
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">Redux</span>
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">Monorepo</span>
+<span class="bg-subtle text-strong rounded-lg px-4 py-2 text-sm font-medium">SaaS</span>
+</div>
+</section>
+<section>
+<h3 class="text-strong mb-4 text-xl font-bold">Projects</h3>
+<div class="grid gap-6">
+<div class="bg-background-light dark:bg-background-dark overflow-hidden rounded-xl border border-subtle shadow-sm transition-shadow duration-300 hover:shadow-lg">
+<div class="aspect-video w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTXzvbNa91XxGRBqve8bXirTIBsuH7fT6mnjjVPQzNj1y7J3rjCBXPiaGcwseeDgKiEtfwx6TvzZhKKkulJyKnmubtbC84fTeNwFNegmEdXVBGn0TeJTSMy_uHyIT1SWuF3HefI9ZjBVtII9M68J8M_LquZ6R9yzTtn5Sbm674gZgW6kVHLyMsg099H62XZufOKgNy5zTRqsnUX0F_M0OS19pv1iNo1-l6qKbBXH4EdVyXvptjk1wvyuQPS6GSFdHW1buNpAxWk-E");'></div>
+<div class="p-4">
+<h4 class="text-strong text-lg font-bold">Project 1</h4>
+<p class="text-subtle mb-2 text-sm">A scalable SaaS application for managing customer relationships.</p>
+<p class="text-subtle text-xs">React, Next.js, Node.js</p>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark overflow-hidden rounded-xl border border-subtle shadow-sm transition-shadow duration-300 hover:shadow-lg">
+<div class="aspect-video w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxZKHeaRTj5xGFoIXVaRYxOGzCK6gdxcaYuafupVPeURVzHkfZPhWVAVpcV4yphtWl815Jz44id7Vp_pd3Fpw5gl21Ic658-eHUz2DIiET-8anvFgpqlpdQbuZK548x3VVKUK162dWS3_GNMeAwAlfsFAmDZvI9OCCMincuh5VgRGcLOc6F3svPJvucoEEz8AiLrtSIPiEXsTlmvw2lv3dq2WL7GQo48gArawzJxyfLodUZ0uCHWfTb2oBp9A_g1JzehsHLxDql28");'></div>
+<div class="p-4">
+<h4 class="text-strong text-lg font-bold">Project 2</h4>
+<p class="text-subtle mb-2 text-sm">A responsive e-commerce platform with advanced filtering and search.</p>
+<p class="text-subtle text-xs">React, Redux</p>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark overflow-hidden rounded-xl border border-subtle shadow-sm transition-shadow duration-300 hover:shadow-lg">
+<div class="aspect-video w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-yYmONYOgXm537nE_nwaLIjQTMcTywQq5t1E7wh0hUHTEmFKI76V5b2k8qKIjabe80q-ffHaMFvdMGLU8seSqPSLHb0xTrgGFIWOg1uGhNfs0b0W4oE3f_0ifk4O7G5hV-kgbtPM_-Kcq_3SIhMJep8OVeVHSEeFB4BtdtBL7Gf2isYG8IF6zCikkCOiJxMV6lX-nO0174Z-iexCEhVAL1oXhqfIhV1X366UwiuBTr1gAdCEci9hLYisQVMXfL2PymVbzwcbTnD8");'></div>
+<div class="p-4">
+<h4 class="text-strong text-lg font-bold">Project 3</h4>
+<p class="text-subtle mb-2 text-sm">A serverless application for real-time data visualization.</p>
+<p class="text-subtle text-xs">Next.js, Node.js</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-background-light/80 py-2 backdrop-blur-sm dark:bg-background-dark/80">
+<nav class="flex justify-around border-t border-subtle pt-2">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,115.55V208a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V168a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V115.55a16,16,0,0,1,5.17-11.78l80-75.48.11-.11a16,16,0,0,1,21.53,0,1.14,1.14,0,0,0,.11.11l80,75.48A16,16,0,0,1,224,115.55Z"></path>
+</svg>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-subtle hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,0-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z"></path>
+</svg>
+<span class="text-xs font-medium">Projects</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-subtle hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z"></path>
+</svg>
+<span class="text-xs font-medium">Contact</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
